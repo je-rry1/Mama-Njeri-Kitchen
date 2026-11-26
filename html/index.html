@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Savanna Grill - authentic Kenyan cuisine in the heart of Nairobi. Nyama choma, pilau, fresh juices and more.">
+    <title>Mama Njeri Kitchen | Authentic Kenyan Cuisine - Nairobi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<!-- ================= NAVIGATION ================= -->
+<header class="site-header" id="siteHeader">
+    <nav class="navbar container" aria-label="Main navigation">
+        <a href="#home" class="logo">Mama Njeri<span>Kitchen</span></a>
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#services" class="nav-link">Services</a></li>
+            <li><a href="#menu" class="nav-link">Menu</a></li>
+            <li><a href="#hours" class="nav-link">Hours</a></li>
+            <li><a href="#gallery" class="nav-link">Gallery</a></li>
+            <li><a href="#offers" class="nav-link">Offers</a></li>
+            <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+            <li><a href="#reservation" class="btn btn-primary btn-sm">Book a Table</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+<!-- ================= HOMEPAGE BANNER ================= -->
+<section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content container">
+        <p class="hero-tag">Welcome to Mama Njeri Kitchen</p>
+        <h1>Authentic Kenyan Flavours,<br>Served With Love</h1>
+        <p class="hero-text">From flame-grilled nyama choma to coastal Swahili pilau, we bring the taste of Kenya to your table.</p>
+        <div class="hero-buttons">
+            <a href="#reservation" class="btn btn-primary">Reserve a Table</a>
+            <a href="#menu" class="btn btn-outline">View Our Menu</a>
+        </div>
+        <p class="open-status" id="openStatus" aria-live="polite"></p>
+    </div>
+</section>
+
+<!-- ================= ABOUT US ================= -->
+<section class="section about" id="about">
+    <div class="container about-grid">
+        <div class="about-image">
+            <img src="../images/about.jpg" alt="Chefs preparing traditional Kenyan dishes in our kitchen" loading="lazy">
+            <div class="experience-badge"><strong>12+</strong><span>Years of<br>Experience</span></div>
+        </div>
+        <div class="about-text">
+            <p class="section-tag">About Us</p>
+            <h2 class="section-title">A Taste of Home Since 2014</h2>
+            <p>Mama Njeri Kitchen started as a small family choma spot on Ngong Road. Today, we are one of Nairobi's favourite places for authentic Kenyan food, cooked from recipes handed down through generations.</p>
+            <p>We source our meat from local farmers, our vegetables fresh every morning from Wakulima Market, and our tea and coffee straight from the highlands of Kericho and Nyeri.</p>
+            <ul class="about-list">
+                <li>Locally sourced, fresh ingredients</li>
+                <li>Traditional recipes, modern presentation</li>
+                <li>Friendly service and a warm family atmosphere</li>
+            </ul>
+            <div class="about-chef">
+                <img src="../images/chef.jpg" alt="Our head chef" loading="lazy">
+                <div><strong>Chef Wanjiru Kamau</strong><span>Head Chef &amp; Co-founder</span></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section class="section services" id="services">
+    <div class="container">
+        <div class="section-header">
+            <p class="section-tag">What We Offer</p>
+            <h2 class="section-title">Our Services</h2>
+        </div>
+        <div class="services-grid">
+            <article class="service-card">
+                <div class="service-icon" aria-hidden="true">&#127860;</div>
+                <h3>Dine-In</h3>
+                <p>Enjoy freshly prepared meals in our cosy dining room or open-air garden terrace.</p>
+            </article>
+            <article class="service-card">
+                <div class="service-icon" aria-hidden="true">&#128666;</div>
+                <h3>Delivery &amp; Takeaway</h3>
+                <p>Order by phone or WhatsApp and get hot meals delivered within Nairobi in 45 minutes.</p>
+            </article>
+            <article class="service-card">
+                <div class="service-icon" aria-hidden="true">&#127881;</div>
+                <h3>Events &amp; Catering</h3>
+                <p>Weddings, ruracio, birthdays and corporate events &mdash; we cater for 20 to 500 guests.</p>
+            </article>
+            <article class="service-card">
+                <div class="service-icon" aria-hidden="true">&#128293;</div>
+                <h3>Private Choma Nights</h3>
+                <p>Book our private grill area for a personalised nyama choma experience with your group.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ================= FOOD & DRINKS MENU ================= -->
+<section class="section menu" id="menu">
+    <div class="container">
+        <div class="section-header">
+            <p class="section-tag">Our Menu</p>
+            <h2 class="section-title">Food &amp; Drinks</h2>
+        </div>
+
+        <div class="menu-tabs" role="tablist">
+            <button class="tab-btn active" role="tab" aria-selected="true" aria-controls="foodMenu" id="foodTab" data-target="foodMenu">Food Menu</button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="drinksMenu" id="drinksTab" data-target="drinksMenu">Drinks Menu</button>
+        </div>
+
+        <!-- Food menu -->
+        <div class="menu-panel active" id="foodMenu" role="tabpanel" aria-labelledby="foodTab">
+            <div class="menu-grid">
+                <article class="menu-item">
+                    <img src="../images/nyama-choma.jpg" alt="Nyama choma" loading="lazy">
+                    <div class="menu-info">
+                        <div class="menu-head"><h3>Nyama Choma (1 kg)</h3><span class="price">KSh 1,800</span></div>
+                        <p>Flame-grilled goat or beef, served with kachumbari and ugali.</p>
+                    </div>
+                </article>
+                <article class="menu-item">
+                    <img src="../images/ugali-sukuma.jpg" alt="Ugali with sukuma wiki" loading="lazy">
+                    <div class="menu-info">
+                        <div class="menu-head"><h3>Ugali &amp; Sukuma Wiki</h3><span class="price">KSh 450</span></div>
+                        <p>Classic maize meal with sautéed collard greens and beef stew.</p>
+                    </div>
+                </article>
+                <article class="menu-item">
+                    <img src="../images/pilau.jpg" alt="Swahili pilau" loading="lazy">
+                    <div class="menu-info">
+                        <div class="menu-head"><h3>Swahili Pilau</h3><span class="price">KSh 650</span></div>
+                        <p>Fragrant spiced rice with tender beef, a coastal Mombasa favourite.</p>
+                    </div>
+                </article>
+                <article class="menu-item">
+                    <img src="../images/chapati.jpg" alt="Chapati and beans" loading="lazy">
+                    <div class="menu-info">
+                        <div class="menu-head"><h3>Chapati &amp; Beans</h3><span class="price">KSh 350</span></div>
+                        <p>Soft layered chapati with coconut-stewed beans.</p>
+                    </div>
+                </article>
+                <article class="menu-item">
+                    <img src="../images/tilapia.jpg" alt="Wet fry tilapia" loading="lazy">
+                    <div class="menu-info">
+                        <div class="menu-head"><h3>Wet Fry Tilapia</h3><span class="price">KSh 1,200</span></div>
+                        <p>Whole Lake Victoria tilapia in tomato-onion sauce with ugali.</p>
+                    </div>
+                </article>
+                <article class="menu-item">
+                    <img src="../images/samosa.jpg" alt="Beef samosas" loading="lazy">
+                    <div class="menu-info">
+                        <div class="menu-head"><h3>Beef Samosas (3 pcs)</h3><span class="price">KSh 250</span></div>
+                        <p>Crispy pastry filled with spiced minced beef, with chilli dip.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+
+        <!-- Drinks menu -->
+        <div class="menu-panel" id="drinksMenu" role="tabpanel" aria-labelledby="drinksTab" hidden>
+            <div class="drinks-layout">
+                <div class="drinks-list">
+                    <h3 class="drinks-cat">Hot Drinks</h3>
+                    <div class="drink-row"><span>Kenyan Chai (Masala Tea)</span><span class="dots"></span><span class="price">KSh 150</span></div>
+                    <div class="drink-row"><span>Kenyan AA Coffee</span><span class="dots"></span><span class="price">KSh 250</span></div>
+                    <div class="drink-row"><span>Dawa (Lemon, Ginger &amp; Honey)</span><span class="dots"></span><span class="price">KSh 300</span></div>
+
+                    <h3 class="drinks-cat">Fresh Juices</h3>
+                    <div class="drink-row"><span>Passion Fruit Juice</span><span class="dots"></span><span class="price">KSh 250</span></div>
+                    <div class="drink-row"><span>Mango Smoothie</span><span class="dots"></span><span class="price">KSh 300</span></div>
+                    <div class="drink-row"><span>Tamarind (Ukwaju) Juice</span><span class="dots"></span><span class="price">KSh 250</span></div>
+
+                    <h3 class="drinks-cat">Soft Drinks &amp; More</h3>
+                    <div class="drink-row"><span>Stoney Tangawizi</span><span class="dots"></span><span class="price">KSh 120</span></div>
+                    <div class="drink-row"><span>Mineral Water (500 ml)</span><span class="dots"></span><span class="price">KSh 100</span></div>
+                    <div class="drink-row"><span>Tusker Lager</span><span class="dots"></span><span class="price">KSh 350</span></div>
+                </div>
+                <div class="drinks-images">
+                    <img src="../images/chai.jpg" alt="Kenyan chai" loading="lazy">
+                    <img src="../images/juice.jpg" alt="Fresh fruit juices" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= OPENING HOURS ================= -->
+<section class="section hours" id="hours">
+    <div class="container hours-grid">
+        <div>
+            <p class="section-tag light">Visit Us</p>
+            <h2 class="section-title light">Opening Hours</h2>
+            <p class="hours-note">Kitchen closes 30 minutes before closing time. Open on public holidays from 12:00 PM.</p>
+        </div>
+        <table class="hours-table" id="hoursTable">
+            <caption class="sr-only">Weekly opening hours</caption>
+            <tbody>
+                <tr data-day="1"><th scope="row">Monday</th><td>10:00 AM &ndash; 10:00 PM</td></tr>
+                <tr data-day="2"><th scope="row">Tuesday</th><td>10:00 AM &ndash; 10:00 PM</td></tr>
+                <tr data-day="3"><th scope="row">Wednesday</th><td>10:00 AM &ndash; 10:00 PM</td></tr>
+                <tr data-day="4"><th scope="row">Thursday</th><td>10:00 AM &ndash; 10:00 PM</td></tr>
+                <tr data-day="5"><th scope="row">Friday</th><td>10:00 AM &ndash; 11:00 PM</td></tr>
+                <tr data-day="6"><th scope="row">Saturday</th><td>10:00 AM &ndash; 11:00 PM</td></tr>
+                <tr data-day="0"><th scope="row">Sunday</th><td>12:00 PM &ndash; 9:00 PM</td></tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section class="section gallery" id="gallery">
+    <div class="container">
+        <div class="section-header">
+            <p class="section-tag">Gallery</p>
+            <h2 class="section-title">Mama Njeri Kitchen</h2>
+        </div>
+        <div class="gallery-grid">
+            <button class="gallery-item wide"><img src="../images/interior.jpg" alt="Our dining room" loading="lazy"></button>
+            <button class="gallery-item"><img src="../images/nyama-choma.jpg" alt="Nyama choma on the grill" loading="lazy"></button>
+            <button class="gallery-item"><img src="../images/pilau.jpg" alt="Swahili pilau" loading="lazy"></button>
+            <button class="gallery-item"><img src="../images/mandazi.jpg" alt="Freshly made mandazi" loading="lazy"></button>
+            <button class="gallery-item"><img src="../images/chai.jpg" alt="Kenyan chai" loading="lazy"></button>
+            <button class="gallery-item wide"><img src="../images/t.jpg" alt="Wet fry tilapia" loading="lazy"></button>
+        </div>
+    </div>
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+        <button class="lb-close" id="lbClose" aria-label="Close">&times;</button>
+        <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous image">&#10094;</button>
+        <figure>
+            <img id="lbImage" src="" alt="">
+            <figcaption id="lbCaption"></figcaption>
+        </figure>
+        <button class="lb-nav lb-next" id="lbNext" aria-label="Next image">&#10095;</button>
+    </div>
+</section>
+
+<!-- ================= SPECIAL OFFERS ================= -->
+<section class="section offers" id="offers">
+    <div class="container">
+        <div class="section-header">
+            <p class="section-tag">Don't Miss Out</p>
+            <h2 class="section-title">Special Offers</h2>
+        </div>
+        <div class="offers-grid">
+            <article class="offer-card featured">
+                <img src="../images/offer.jpg" alt="Family choma platter" loading="lazy">
+                <div class="offer-body">
+                    <span class="offer-badge">-20%</span>
+                    <h3>Family Choma Sunday</h3>
+                    <p>2 kg nyama choma, ugali, kachumbari and 4 sodas for the whole family.</p>
+                    <p class="offer-price"><del>KSh 4,500</del> <strong>KSh 3,600</strong></p>
+                    <a href="#reservation" class="btn btn-primary btn-sm" data-occasion="Family Choma Sunday">Book This Offer</a>
+                </div>
+            </article>
+            <article class="offer-card">
+                <img src="../images/chaim.jpg" alt="Chai Mandazi" loading="lazy">
+                <div class="offer-body">
+                    <span class="offer-badge">Happy Hour</span>
+                    <h3>Chai &amp; Mandazi</h3>
+                    <p>Monday to Friday, 3:00 PM &ndash; 5:00 PM. Any hot drink plus two mandazi.</p>
+                    <p class="offer-price"><strong>KSh 200</strong></p>
+                </div>
+            </article>
+            <article class="offer-card">
+                <img src="../images/stud.jpg" alt="Student" loading="lazy">
+                <div class="offer-body">
+                    <span class="offer-badge">Students</span>
+                    <h3>Student Lunch Deal</h3>
+                    <p>Show your student ID for 15% off any main meal, weekdays 12:00 PM &ndash; 3:00 PM.</p>
+                    <p class="offer-price"><strong>15% OFF</strong></p>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ================= RESERVATION FORM ================= -->
+<section class="section reservation" id="reservation">
+    <div class="container reservation-grid">
+        <div class="reservation-info">
+            <p class="section-tag light">Reservations</p>
+            <h2 class="section-title light">Book Your Table</h2>
+            <p>Reserve online and we'll have your table ready. For groups larger than 20, please call us directly.</p>
+            <ul class="res-points">
+                <li>Instant confirmation reference</li>
+                <li>Free cancellation up to 2 hours before</li>
+                <li>Special occasions? Let us know!</li>
+            </ul>
+        </div>
+
+        <form class="reservation-form" id="reservationForm" action="../php/reserve.php" method="POST" novalidate>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="fullName">Full Name *</label>
+                    <input type="text" id="fullName" name="full_name" placeholder="e.g. John Otieno" autocomplete="name" required>
+                    <small class="error-msg"></small>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+                    <small class="error-msg"></small>
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" placeholder="0712 345 678" autocomplete="tel" required>
+                    <small class="error-msg"></small>
+                </div>
+                <div class="form-group">
+                    <label for="guests">Number of Guests *</label>
+                    <input type="number" id="guests" name="guests" min="1" max="20" value="2" required>
+                    <small class="error-msg"></small>
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="resDate">Date *</label>
+                    <input type="date" id="resDate" name="reservation_date" required>
+                    <small class="error-msg"></small>
+                </div>
+                <div class="form-group">
+                    <label for="resTime">Time *</label>
+                    <input type="time" id="resTime" name="reservation_time" step="900" required>
+                    <small class="error-msg"></small>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="occasion">Occasion</label>
+                <select id="occasion" name="occasion">
+                    <option value="">None</option>
+                    <option>Birthday</option>
+                    <option>Anniversary</option>
+                    <option>Business Meeting</option>
+                    <option>Family Choma Sunday</option>
+                    <option>Other</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="requests">Special Requests</label>
+                <textarea id="requests" name="special_requests" rows="3" maxlength="500" placeholder="Dietary needs, seating preference..."></textarea>
+                <small class="error-msg"></small>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block" id="resSubmit">Confirm Reservation</button>
+            <div class="form-alert" id="resAlert" role="alert" hidden></div>
+        </form>
+    </div>
+</section>
+
+<!-- ================= TESTIMONIALS ================= -->
+<section class="section testimonials" id="testimonials">
+    <div class="container">
+        <div class="section-header">
+            <p class="section-tag">Testimonials</p>
+            <h2 class="section-title">What Our Guests Say</h2>
+        </div>
+        <div class="slider" id="testimonialSlider">
+            <div class="slides">
+                <blockquote class="testimonial active">
+                    <div class="stars" aria-label="5 out of 5 stars"></div>
+                    <p>"The best nyama choma in Nairobi, hands down. The meat was tender and the kachumbari fresh. We'll be back every Sunday!"</p>
+                    <footer><span class="avatar">GM</span><cite>Grace Mwangi<small>Westlands</small></cite></footer>
+                </blockquote>
+                <blockquote class="testimonial">
+                    <div class="stars" aria-label="5 out of 5 stars"></div>
+                    <p>"We had our ruracio catered by Mama Njeri Kitchen for 200 guests. Everything was on time and the pilau was the talk of the day."</p>
+                    <footer><span class="avatar">BO</span><cite>Brian Ochieng<small>Kilimani</small></cite></footer>
+                </blockquote>
+                <blockquote class="testimonial">
+                    <div class="stars" aria-label="4 out of 5 stars"></div>
+                    <p>"Lovely atmosphere and friendly staff. The dawa and chapati beans combo is a must-try. Booking online was super easy."</p>
+                    <footer><span class="avatar">AN</span><cite>Amina Njeri<small>Karen</small></cite></footer>
+                </blockquote>
+            </div>
+            <div class="slider-controls">
+                <button class="slider-btn" id="prevSlide" aria-label="Previous testimonial">&#10094;</button>
+                <div class="dots-nav" id="sliderDots"></div>
+                <button class="slider-btn" id="nextSlide" aria-label="Next testimonial">&#10095;</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="section contact" id="contact">
+    <div class="container contact-grid">
+        <div class="contact-info">
+            <p class="section-tag">Get In Touch</p>
+            <h2 class="section-title">Contact Information</h2>
+            <ul class="contact-list">
+                <li><span class="c-icon" aria-hidden="true">&#128205;</span><div><strong>Address</strong><p>Ngong Road, Opposite Prestige Plaza<br>P.O. Box 12345-00100, Nairobi, Kenya</p></div></li>
+                <li><span class="c-icon" aria-hidden="true">&#128222;</span><div><strong>Phone / WhatsApp</strong><p><a href="tel:+254712345678">+254 712 345 678</a></p></div></li>
+                <li><span class="c-icon" aria-hidden="true">&#9993;</span><div><strong>Email</strong><p><a href="mailto:info@mamanjerikitchen.co.ke">info@mamanjerikitchen.co.ke</a></p></div></li>
+            </ul>
+            <div class="map-wrap">
+                <iframe title="Map showing Ngong Road, Nairobi" src="https://www.openstreetmap.org/export/embed.html?bbox=36.77%2C-1.31%2C36.80%2C-1.29&amp;layer=mapnik" loading="lazy"></iframe>
+            </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" action="../php/contact.php" method="POST" novalidate>
+            <h3>Send Us a Message</h3>
+            <div class="form-group">
+                <label for="cName">Your Name *</label>
+                <input type="text" id="cName" name="name" required>
+                <small class="error-msg"></small>
+            </div>
+            <div class="form-group">
+                <label for="cEmail">Your Email *</label>
+                <input type="email" id="cEmail" name="email" required>
+                <small class="error-msg"></small>
+            </div>
+            <div class="form-group">
+                <label for="cSubject">Subject *</label>
+                <input type="text" id="cSubject" name="subject" required>
+                <small class="error-msg"></small>
+            </div>
+            <div class="form-group">
+                <label for="cMessage">Message *</label>
+                <textarea id="cMessage" name="message" rows="5" maxlength="1000" required></textarea>
+                <small class="error-msg"></small>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+            <div class="form-alert" id="contactAlert" role="alert" hidden></div>
+        </form>
+    </div>
+</section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+    <div class="container footer-grid">
+        <div>
+            <a href="#home" class="logo">Mama Njeri<span>Kitchen</span></a>
+            <p>Authentic Kenyan cuisine in the heart of Nairobi.</p>
+        </div>
+        <div>
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#reservation">Reservations</a></li>
+                <li><a href="#offers">Offers</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4>Follow Us</h4>
+            <ul class="social">
+                <li><a href="#" aria-label="Facebook">Facebook</a></li>
+                <li><a href="#" aria-label="Instagram">Instagram</a></li>
+                <li><a href="#" aria-label="X / Twitter">X (Twitter)</a></li>
+            </ul>
+        </div>
+    </div>
+    <p class="copyright">&copy; <span id="year"></span> Mama Njeri Kitchen. All rights reserved.</p>
+</footer>
+
+<a href="#home" class="back-to-top" id="backToTop" aria-label="Back to top">&#8679;</a>
+
+<script src="../javascript/main.js"></script>
+</body>
+</html>
